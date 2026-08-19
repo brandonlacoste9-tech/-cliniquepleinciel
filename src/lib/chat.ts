@@ -1,4 +1,4 @@
-import { gamfUrl, gapUrl, house, rvsqUrl } from '@/content/house';
+import { gamfUrl, gapUrl, house, rvsqUrl, walkinBookUrl } from '@/content/house';
 import type { Locale } from '@/i18n/routing';
 
 function fold(raw: string): string {
@@ -71,9 +71,12 @@ export function continueChat(raw: string, locale: Locale, _state?: BookState): C
         fr: 'Sans rendez-vous : option 2 au 514-337-3171. La page dit 7 h – 19 h tous les jours, y compris les fériés. Vous pouvez aussi passer par RVSQ. Pas besoin d’un médecin de famille ici. Visiteurs hors Québec bienvenus.',
       }),
       links: [
+        {
+          href: walkinBookUrl(locale),
+          label: locale === 'fr' ? 'Consulter sans rendez-vous' : 'See a doctor without an appointment',
+        },
         { href: house.phoneHref, label: `${house.phone} · 2` },
         { href: rvsqUrl(locale), label: 'RVSQ' },
-        { href: house.bonjourSante, label: 'Bonjour Santé' },
       ],
     };
   }

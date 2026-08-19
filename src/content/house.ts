@@ -36,6 +36,10 @@ export const house = {
     fr: 'https://www.quebec.ca/sante/trouver-une-ressource/inscription-aupres-dun-medecin-de-famille',
   },
   bonjourSante: 'https://bonjour-sante.ca/uno/clinique/cmlepleinciel',
+  walkinBook: {
+    en: 'https://www.rvsq.gouv.qc.ca/en/public/Pages/home.aspx',
+    fr: 'https://www.rvsq.gouv.qc.ca/fr/public/Pages/accueil.aspx',
+  },
   sexandu: 'https://www.sexandu.ca/fr/',
   founded: 1998,
 } as const;
@@ -52,6 +56,10 @@ export function gamfUrl(locale: Locale) {
   return house.gamf[locale];
 }
 
+export function walkinBookUrl(locale: Locale) {
+  return house.walkinBook[locale];
+}
+
 /** Walk-in page: 7 days and holidays, 7:00–19:00. */
 export const hours = [
   {
@@ -61,13 +69,13 @@ export const hours = [
 ] as const;
 
 export const weekdayHours = [
-  { weekday: 0, days: { en: 'Sunday', fr: 'Dimanche' }, time: { en: '7:00–19:00', fr: '7 h – 19 h' } },
+  { weekday: 0, days: { en: 'Sunday', fr: 'Dimanche' }, time: { en: '9:00–16:00', fr: '9 h – 16 h' } },
   { weekday: 1, days: { en: 'Monday', fr: 'Lundi' }, time: { en: '7:00–19:00', fr: '7 h – 19 h' } },
   { weekday: 2, days: { en: 'Tuesday', fr: 'Mardi' }, time: { en: '7:00–19:00', fr: '7 h – 19 h' } },
   { weekday: 3, days: { en: 'Wednesday', fr: 'Mercredi' }, time: { en: '7:00–19:00', fr: '7 h – 19 h' } },
   { weekday: 4, days: { en: 'Thursday', fr: 'Jeudi' }, time: { en: '7:00–19:00', fr: '7 h – 19 h' } },
   { weekday: 5, days: { en: 'Friday', fr: 'Vendredi' }, time: { en: '7:00–19:00', fr: '7 h – 19 h' } },
-  { weekday: 6, days: { en: 'Saturday', fr: 'Samedi' }, time: { en: '7:00–19:00', fr: '7 h – 19 h' } },
+  { weekday: 6, days: { en: 'Saturday', fr: 'Samedi' }, time: { en: '9:00–16:00', fr: '9 h – 16 h' } },
 ] as const;
 
 const weekdayShort: Record<string, number> = {

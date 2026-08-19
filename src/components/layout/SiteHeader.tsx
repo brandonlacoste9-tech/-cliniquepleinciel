@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { HoursStrip } from '@/components/layout/HoursStrip';
+import { WalkinBar } from '@/components/layout/WalkinBar';
 import { LocaleSwitch } from '@/components/layout/LocaleSwitch';
 import { house } from '@/content/house';
 import { Link, usePathname } from '@/i18n/navigation';
@@ -50,6 +51,7 @@ export function SiteHeader() {
   return (
     <div className={open ? 'sticky top-0 z-[70]' : 'sticky top-0 z-30'}>
       <HoursStrip />
+      <WalkinBar />
     <header className="bg-navy text-paper">
       <a
         href="#content"

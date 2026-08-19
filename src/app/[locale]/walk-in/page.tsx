@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { gamfUrl, house, rvsqUrl } from '@/content/house';
+import { gamfUrl, house, rvsqUrl, walkinBookUrl } from '@/content/house';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 
@@ -27,6 +27,7 @@ export default async function WalkInPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('walkin');
+  const home = await getTranslations('home');
   const lang = locale as Locale;
 
   return (
@@ -38,6 +39,9 @@ export default async function WalkInPage({ params }: Props) {
       <p className="mt-3 text-sm text-muted">{t('hoursConflict')}</p>
 
       <div className="mt-10 flex flex-wrap gap-3">
+        <a href={walkinBookUrl(lang)} className="btn btn-solid">
+          {home('ctaSeeDoctor')}
+        </a>
         <Pill href={house.phoneHref}>{house.phone} · 2</Pill>
         <Pill href={rvsqUrl(lang)}>{t('rvsq')}</Pill>
         <Pill href={house.bonjourSante}>{t('bonjour')}</Pill>

@@ -22,6 +22,7 @@
     "ctaAppointments": "Find where to go",
     "ctaCall": "Call the clinic",
     "ctaWalkin": "Walk-in",
+    "ctaSeeDoctor": "Click here to see a doctor without an appointment",
     "ctaServices": "Our services",
     "strip": "Family medicine · Walk-in · Specialists · Women’s health · Sexual health",
     "gmfTitle": "A GMF-R clinic",
@@ -46,7 +47,8 @@
     "lead": "Since 1998, Le Plein Ciel has offered care to Saint-Laurent and surrounding areas. It is a GMF-R — a family medicine group with walk-in access, including weekends and holidays."
   },
   "hours": {
-    "today": "Walk-in today"
+    "today": "Temporary hours",
+    "banner": "Monday–Friday 7:00–19:00 · Saturday–Sunday 9:00–16:00"
   },
   "appointments": {
     "title": "Appointment",

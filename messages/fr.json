@@ -22,6 +22,7 @@
     "ctaAppointments": "Trouver où aller",
     "ctaCall": "Appeler la clinique",
     "ctaWalkin": "Sans rendez-vous",
+    "ctaSeeDoctor": "Cliquez ici pour consulter un médecin sans rendez-vous",
     "ctaServices": "Nos services",
     "strip": "Médecine de famille · Sans rendez-vous · Spécialistes · Santé des femmes · Santé sexuelle",
     "gmfTitle": "Une clinique GMF-R",
@@ -46,7 +47,8 @@
     "lead": "Depuis 1998, Le Plein Ciel soigne Saint-Laurent et les alentours. C’est un GMF-R — un groupe de médecine de famille avec accès sans rendez-vous, y compris les fins de semaine et les fériés."
   },
   "hours": {
-    "today": "Sans RDV aujourd’hui"
+    "today": "Horaires temporaires",
+    "banner": "Lundi–vendredi 7 h – 19 h · Samedi–dimanche 9 h – 16 h"
   },
   "appointments": {
     "title": "Rendez-vous",

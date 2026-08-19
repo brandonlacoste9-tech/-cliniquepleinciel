@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { gmfTeam, house, hours } from '@/content/house';
+import { gmfTeam, house, hours, walkinBookUrl } from '@/content/house';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 
@@ -18,7 +18,7 @@ export default async function HomePage({ params }: Props) {
     <>
       <section className="relative isolate min-h-[min(88vh,52rem)] overflow-hidden bg-navy">
         <Image
-          src="/hero.jpg"
+          src="/hero-entrance.jpg"
           alt=""
           fill
           priority
@@ -36,11 +36,11 @@ export default async function HomePage({ params }: Props) {
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-relaxed font-light text-paper/85">{t('lead')}</p>
           <div className="mt-10 flex flex-wrap items-center gap-3">
+            <a href={walkinBookUrl(lang)} className="btn bg-accent text-paper hover:bg-[#b00e28]">
+              {t('ctaSeeDoctor')}
+            </a>
             <Link href="/walk-in" className="btn btn-frost">
               {t('ctaWalkin')}
-            </Link>
-            <Link href="/appointment" className="btn btn-frost">
-              {t('ctaAppointments')}
             </Link>
             <a href={house.phoneHref} className="btn btn-frost">
               {t('ctaCall')}
