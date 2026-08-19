@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "site": "Clinique Le Plein Ciel",
+    "description": "GMF-R à Saint-Laurent depuis 1998. Médecine de famille, sans rendez-vous, spécialistes, santé des femmes. Soins RAMQ selon la clinique."
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "services": "Services",
+    "clinic": "La clinique",
+    "appointments": "Rendez-vous",
+    "walkin": "Sans RDV",
+    "contact": "Contact",
+    "call": "Appeler",
+    "book": "Réserver",
+    "menu": "Menu",
+    "close": "Fermer"
+  },
+  "home": {
+    "kicker": "Saint-Laurent · GMF-R · depuis 1998",
+    "title": "Le Plein Ciel",
+    "lead": "Un groupe de médecine de famille à Saint-Laurent. Sans rendez-vous sept jours sur sept, spécialistes dans le même édifice, suivi de grossesse et santé sexuelle.",
+    "ctaAppointments": "Trouver où aller",
+    "ctaCall": "Appeler la clinique",
+    "ctaWalkin": "Sans rendez-vous",
+    "ctaServices": "Nos services",
+    "strip": "Médecine de famille · Sans rendez-vous · Spécialistes · Santé des femmes · Santé sexuelle",
+    "gmfTitle": "Une clinique GMF-R",
+    "gmfLead": "Les médecins de famille travaillent avec d’autres professionnels pour le suivi, la qualité et l’accès, au même endroit. Ils collaborent avec les hôpitaux, pharmacies et services sociaux de la région.",
+    "gmfBody": "Sur place : infirmières cliniciennes, psychologues, travailleurs sociaux, nutritionnistes, inhalothérapeutes, kinésiologues et pharmaciens cliniciens. Radiologie simple, échographie et prises de sang.",
+    "sinceTitle": "Depuis 1998",
+    "sinceLead": "Des soins pour Saint-Laurent et les alentours. L’ancien site dit encore « plus de 20 ans » — l’année de fondation est 1998.",
+    "chronoTitle": "Salle d’attente",
+    "chronoLead": "La clinique est partenaire de Chronometriq pour les délais sur place. Ce site n’ouvre pas cette file et ne réserve pas de plage.",
+    "ramqTitle": "RAMQ",
+    "ramqLead": "La page Contact de la clinique dit que tous les services sont couverts par la RAMQ. Nous n’inventons pas de tarifs privés.",
+    "visitTitle": "Venir"
+  },
+  "services": {
+    "kicker": "dans un même édifice",
+    "title": "Services",
+    "lead": "Cinq portes : médecine de famille, sans rendez-vous, spécialistes, santé des femmes, santé sexuelle. Les numéros diffèrent. Les spécialistes demandent une référence."
+  },
+  "clinic": {
+    "kicker": "Côte-Vertu",
+    "title": "La clinique",
+    "lead": "Depuis 1998, Le Plein Ciel soigne Saint-Laurent et les alentours. C’est un GMF-R — un groupe de médecine de famille avec accès sans rendez-vous, y compris les fins de semaine et les fériés."
+  },
+  "hours": {
+    "today": "Sans RDV aujourd’hui"
+  },
+  "appointments": {
+    "title": "Rendez-vous",
+    "lead": "Ce site ne réserve pas de plage. Choisissez la porte, puis téléphonez ou passez par RVSQ.",
+    "familyTitle": "Votre médecin de famille est ici",
+    "familyDoor": "Rendez-vous pour les patients de la clinique. Lundi au vendredi 9 h – 17 h. Ligne principale.",
+    "walkinTitle": "Sans rendez-vous",
+    "walkinDoor": "Pas besoin d’un médecin de famille ici. Option 2, tous les jours 7 h – 19 h y compris les fériés — selon la page sans rendez-vous.",
+    "walkinCta": "Détails sans RDV",
+    "specialistsTitle": "Spécialistes",
+    "specialistsDoor": "Rendez-vous et référence d’un médecin de famille. 514-744-8109.",
+    "womenTitle": "Santé des femmes",
+    "womenDoor": "La gynécologie demande une référence. Suivi de grossesse et cours prénataux gratuits si vous êtes suivie ici. 514-337-4545.",
+    "hoursNote": "La page Contact affiche encore des horaires temporaires (semaine 7 h – 17 h, fin de semaine 9 h – 16 h). La page sans rendez-vous dit 7 h – 19 h tous les jours. Appelez pour confirmer.",
+    "emailNote": "Utilisez le téléphone ou RVSQ. Ce site ne réserve pas.",
+    "urgentLead": "Si votre état devient grave ou que vous ne pouvez pas attendre, composez le 911 ou le 811, ou rendez-vous à l’urgence de l’hôpital de votre choix."
+  },
+  "walkin": {
+    "kicker": "sept jours · fériés inclus",
+    "title": "Sans rendez-vous",
+    "lead": "Urgence mineure et sans rendez-vous à Saint-Laurent. Patients hors Québec et visiteurs d’autres pays bienvenus. Option 2 au téléphone de la clinique.",
+    "hours": "Du lundi au dimanche et jours fériés : 7 h – 19 h — selon la page sans rendez-vous de la clinique.",
+    "hoursConflict": "La page Contact dit encore des horaires temporaires (semaine 7 h – 17 h, fin de semaine 9 h – 16 h). Appelez le 514-337-3171 avant de vous déplacer.",
+    "phoneOption": "Téléphone de la clinique, option 2.",
+    "listTitle": "Ce qu’ils publient",
+    "item1": "Suture de lacération, brûlures, blessure aux yeux, ablation de corps étranger",
+    "item2": "Chirurgies mineures (drainage d’abcès, ongles d’orteil)",
+    "item3": "Traitement de verrue",
+    "item4": "Examen médical SAAQ",
+    "item5": "Retrait de points et de bandage",
+    "item6": "ECG au repos",
+    "familyTitle": "Vous cherchez un médecin de famille ?",
+    "familyLead": "Les rendez-vous de médecine de famille sont pour les patients déjà suivis ici. Pour un médecin de famille au Québec : GAMF. Le sans rendez-vous n’exige pas cela.",
+    "gamf": "S’inscrire au GAMF",
+    "rvsq": "RVSQ",
+    "bonjour": "Fiche Bonjour Santé",
+    "urgent": "Ce n’est pas l’urgence d’un hôpital. Si vous ne pouvez pas attendre : 911 ou 811.",
+    "back": "Guide de rendez-vous",
+    "contact": "Contact"
+  },
+  "contact": {
+    "kicker": "Côte-Vertu",
+    "title": "Contact",
+    "phoneTitle": "Téléphone",
+    "fax": "Télécopieur",
+    "emailTitle": "Courriel",
+    "hoursTitle": "Heures telles que publiées",
+    "hoursWalkin": "Page sans rendez-vous : tous les jours et fériés 7 h – 19 h.",
+    "hoursFamily": "Médecine de famille et spécialistes : lundi au vendredi 9 h – 17 h.",
+    "hoursTemp": "Page Contact encore marquée temporaire : semaine 7 h – 17 h, fin de semaine 9 h – 16 h. Confirmez par téléphone.",
+    "accessTitle": "S’y rendre",
+    "parking": "Stationnement payant",
+    "transit": "Métro Côte-Vertu, puis bus 121 ou 171, environ cinq minutes",
+    "access": "Accessible en fauteuil roulant",
+    "map": "Ouvrir dans Maps",
+    "book": "Rendez-vous",
+    "careers": "Médecins : envoyez un CV au courriel de la clinique.",
+    "linesTitle": "Lignes directes"
+  },
+  "chat": {
+    "open": "Demander à la clinique",
+    "title": "Le Plein Ciel",
+    "status": "Vous oriente vers la bonne porte. Ne réserve pas de plage. Pas de conseils médicaux.",
+    "close": "Fermer",
+    "placeholder": "Écrivez votre question…",
+    "placeholderReason": "Pourquoi cherchez-vous un soin ?",
+    "placeholderAttached": "Médecin de famille ici ? Oui ou non",
+    "book": "Trouver où aller",
+    "bookPrompt": "Je veux prendre rendez-vous",
+    "send": "Envoyer",
+    "mic": "Parler",
+    "listening": "J’écoute…",
+    "emailNote": "Envoyer ceci par courriel"
+  },
+  "footer": {
+    "line": "Groupe de médecine de famille · Saint-Laurent · depuis 1998"
+  }
+}

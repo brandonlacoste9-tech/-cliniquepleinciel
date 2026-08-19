@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "site": "Clinique Le Plein Ciel",
+    "description": "GMF-R family medicine and walk-in clinic in Saint-Laurent since 1998. Specialists, women’s health, sexual health. RAMQ-covered care as published by the clinic."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "services": "Services",
+    "clinic": "The clinic",
+    "appointments": "Appointment",
+    "walkin": "Walk-in",
+    "contact": "Contact",
+    "call": "Call",
+    "book": "Book",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "home": {
+    "kicker": "Saint-Laurent · GMF-R · since 1998",
+    "title": "Le Plein Ciel",
+    "lead": "A family medicine group in Saint-Laurent. Walk-in seven days a week, specialists in the same building, and care for pregnancy and sexual health.",
+    "ctaAppointments": "Find where to go",
+    "ctaCall": "Call the clinic",
+    "ctaWalkin": "Walk-in",
+    "ctaServices": "Our services",
+    "strip": "Family medicine · Walk-in · Specialists · Women’s health · Sexual health",
+    "gmfTitle": "A GMF-R clinic",
+    "gmfLead": "Family physicians work with other health professionals so patients get follow-up, quality, and access in one place. They work with hospitals, pharmacies, and social services in the region.",
+    "gmfBody": "On site: clinical nurses, psychologists, social workers, nutritionists, respiratory therapists, kinesiologists, and clinical pharmacists. Simple radiology, ultrasound, and blood tests.",
+    "sinceTitle": "Since 1998",
+    "sinceLead": "Care for Saint-Laurent and nearby. The live WordPress site still says “more than 20 years” — the founding year is 1998.",
+    "chronoTitle": "Waiting room",
+    "chronoLead": "The clinic partners with Chronometriq to ease waits on site. This website does not open that queue and does not book a slot.",
+    "ramqTitle": "RAMQ",
+    "ramqLead": "The clinic’s contact page says all services are covered by RAMQ. We do not invent a private fee list.",
+    "visitTitle": "Visit"
+  },
+  "services": {
+    "kicker": "in one building",
+    "title": "Services",
+    "lead": "Five doors: family medicine, walk-in, specialists, women’s health, sexual health. Phone numbers differ. Specialists need a referral."
+  },
+  "clinic": {
+    "kicker": "Côte-Vertu",
+    "title": "The clinic",
+    "lead": "Since 1998, Le Plein Ciel has offered care to Saint-Laurent and surrounding areas. It is a GMF-R — a family medicine group with walk-in access, including weekends and holidays."
+  },
+  "hours": {
+    "today": "Walk-in today"
+  },
+  "appointments": {
+    "title": "Appointment",
+    "lead": "This site does not book a slot. Pick the door, then call or use RVSQ.",
+    "familyTitle": "Your family doctor is here",
+    "familyDoor": "Appointments for clinic patients. Monday–Friday 9:00–17:00. Call the main line.",
+    "walkinTitle": "Walk-in",
+    "walkinDoor": "No family doctor here required. Option 2, every day 7:00–19:00 including holidays — as published on the walk-in page.",
+    "walkinCta": "Walk-in details",
+    "specialistsTitle": "Specialists",
+    "specialistsDoor": "Appointment and a family-doctor referral. 514-744-8109.",
+    "womenTitle": "Women’s health",
+    "womenDoor": "Gynecology needs a referral. Pregnancy follow-up and free prenatal classes if you are followed here. 514-337-4545.",
+    "hoursNote": "The contact page still lists temporary hours (weekdays 7:00–17:00, weekend 9:00–16:00). The walk-in page says 7:00–19:00 every day. Call to confirm.",
+    "emailNote": "Use the phone or RVSQ. This website does not book.",
+    "urgentLead": "If your condition becomes serious or you cannot wait, call 911 or 811, or go to the emergency room of the hospital of your choice."
+  },
+  "walkin": {
+    "kicker": "seven days · holidays included",
+    "title": "Walk-in",
+    "lead": "Minor emergency and walk-in in Saint-Laurent. Out-of-province patients and visitors from other countries are welcome. Option 2 on the clinic line.",
+    "hours": "Monday to Sunday and public holidays: 7:00–19:00 — as published on the clinic’s walk-in page.",
+    "hoursConflict": "The contact page still says temporary hours (weekdays 7:00–17:00, weekend 9:00–16:00). Call 514-337-3171 to confirm before you come.",
+    "phoneOption": "Clinic phone, option 2.",
+    "listTitle": "What they list",
+    "item1": "Laceration suture, burns, eye injury, foreign-body removal",
+    "item2": "Minor surgery (abscess drainage, toenails)",
+    "item3": "Wart treatment",
+    "item4": "SAAQ medical exam",
+    "item5": "Stitch and bandage removal",
+    "item6": "Resting ECG",
+    "familyTitle": "Looking for a family doctor?",
+    "familyLead": "Family-medicine appointments are for patients already with a doctor here. To register for a family doctor in Quebec, use GAMF. Walk-in does not require that.",
+    "gamf": "Register on GAMF",
+    "rvsq": "RVSQ",
+    "bonjour": "Bonjour Santé listing",
+    "urgent": "This is not a hospital emergency room. If you cannot wait, call 911 or 811.",
+    "back": "Appointment guide",
+    "contact": "Contact"
+  },
+  "contact": {
+    "kicker": "Côte-Vertu",
+    "title": "Contact",
+    "phoneTitle": "Phone",
+    "fax": "Fax",
+    "emailTitle": "Email",
+    "hoursTitle": "Hours as published",
+    "hoursWalkin": "Walk-in page: every day and holidays 7:00–19:00.",
+    "hoursFamily": "Family medicine and specialists: Monday–Friday 9:00–17:00.",
+    "hoursTemp": "Contact page still labelled temporary: weekdays 7:00–17:00, weekend 9:00–16:00. Confirm by phone.",
+    "accessTitle": "Getting here",
+    "parking": "Paid parking",
+    "transit": "Côte-Vertu metro, then bus 121 or 171, about five minutes",
+    "access": "Wheelchair accessible",
+    "map": "Open in Maps",
+    "book": "Appointments",
+    "careers": "Physicians: send a CV to the clinic email.",
+    "linesTitle": "Direct lines"
+  },
+  "chat": {
+    "open": "Ask the clinic",
+    "title": "Le Plein Ciel",
+    "status": "Points you to the right door. Does not book a slot. Not medical advice.",
+    "close": "Close",
+    "placeholder": "Type your question…",
+    "placeholderReason": "Why are you seeking care?",
+    "placeholderAttached": "Family doctor here? Yes or no",
+    "book": "Find where to go",
+    "bookPrompt": "I want to book an appointment",
+    "send": "Send",
+    "mic": "Speak",
+    "listening": "Listening…",
+    "emailNote": "Email this to the clinic"
+  },
+  "footer": {
+    "line": "Family medicine group · Saint-Laurent · since 1998"
+  }
+}
