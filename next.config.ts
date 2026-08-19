@@ -22,6 +22,16 @@ const nextConfig: NextConfig = {
         destination: '/:locale/walk-in',
         permanent: false,
       },
+      {
+        source: '/:locale/our-clinic',
+        destination: '/:locale/clinic',
+        permanent: false,
+      },
+      {
+        source: '/:locale/carriere',
+        destination: '/:locale/careers',
+        permanent: false,
+      },
     ];
   },
 };

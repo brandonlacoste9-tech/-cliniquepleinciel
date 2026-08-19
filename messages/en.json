@@ -6,7 +6,7 @@
   "nav": {
     "skip": "Skip to content",
     "services": "Services",
-    "clinic": "The clinic",
+    "clinic": "Our clinic",
     "appointments": "Appointment",
     "walkin": "Walk-in",
     "contact": "Contact",
@@ -40,7 +40,8 @@
     "chronoLead": "The clinic partners with Chronometriq to ease waits on site. This website does not open that queue and does not book a slot.",
     "ramqTitle": "RAMQ",
     "ramqLead": "The clinic’s contact page says all services are covered by RAMQ. We do not invent a private fee list.",
-    "visitTitle": "Visit"
+    "visitTitle": "Visit",
+    "visitNote": "Temporary hours, as on the red bar. The walk-in page also publishes 7:00–19:00 every day including holidays. Call to confirm."
   },
   "services": {
     "kicker": "in one building",
@@ -49,8 +50,23 @@
   },
   "clinic": {
     "kicker": "Côte-Vertu",
-    "title": "The clinic",
-    "lead": "Since 1998, Le Plein Ciel has offered care to Saint-Laurent and surrounding areas. It is a GMF-R — a family medicine group with walk-in access, including weekends and holidays."
+    "title": "Our clinic",
+    "lead": "Since 1998, Le Plein Ciel has offered care to Saint-Laurent and surrounding areas. It is a GMF-R — family physicians working with other professionals in one building.",
+    "gmfTitle": "What a GMF-R is",
+    "gmfBody": "A family medicine group. Better follow-up, quality, and access. Doctors here work with hospitals, pharmacies, and social services in the region.",
+    "onsiteTitle": "On site",
+    "onsite": "Simple radiology and ultrasound, blood tests, and a GMF team: clinical nurses, psychologists, social workers, nutritionists, respiratory therapists, kinesiologists, and clinical pharmacists.",
+    "walkinNote": "Walk-in is advertised all week, including weekends and holidays. See the red bar for the temporary hours they currently post.",
+    "ctaWalkin": "Walk-in",
+    "ctaContact": "Contact"
+  },
+  "careers": {
+    "kicker": "physicians only",
+    "title": "Careers",
+    "lead": "The clinic says it is always looking for doctors and specialists. They only accept applications from physicians.",
+    "why": "They list administrative support, continuing education, offices designed for the work, and complementary work between family doctors, specialists, and other professionals in the building.",
+    "cta": "Send your CV to the clinic",
+    "note": "Attach a CV. This website does not collect files."
   },
   "hours": {
     "today": "Temporary hours",

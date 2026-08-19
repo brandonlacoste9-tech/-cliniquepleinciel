@@ -30,7 +30,7 @@
   html {
     background: var(--paper);
     color: var(--ink);
-    scroll-padding-top: 9.5rem;
+    scroll-padding-top: 6.5rem;
   }
 
   body {

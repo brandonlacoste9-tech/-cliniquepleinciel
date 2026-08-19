@@ -224,7 +224,7 @@ export function LetsChat() {
     <>
       {open ? (
         <section
-          className="fixed bottom-6 right-4 z-50 flex max-h-[min(32rem,70dvh)] w-[min(calc(100vw-2rem),22rem)] flex-col overflow-hidden rounded-xl bg-paper shadow-[0_16px_40px_rgba(1,2,5,0.18)]"
+          className="fixed right-4 bottom-16 z-50 flex max-h-[min(32rem,70dvh)] w-[min(calc(100vw-2rem),22rem)] flex-col overflow-hidden rounded-xl bg-paper shadow-[0_16px_40px_rgba(1,2,5,0.18)]"
           aria-label={t('title')}
         >
           <header className="flex items-start justify-between gap-3 bg-navy px-4 py-3 text-paper">
@@ -306,7 +306,7 @@ export function LetsChat() {
         <button
           type="button"
           onClick={() => void openDesk()}
-          className="fixed bottom-6 right-4 z-40 flex items-center gap-2 rounded-lg bg-navy px-4 py-2.5 text-sm text-paper"
+          className="fixed right-4 bottom-16 z-40 flex items-center gap-2 rounded-lg bg-navy px-4 py-2.5 text-sm text-paper"
         >
           <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden="true">
             <path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" />

@@ -6,7 +6,7 @@
   "nav": {
     "skip": "Aller au contenu",
     "services": "Services",
-    "clinic": "La clinique",
+    "clinic": "Notre clinique",
     "appointments": "Rendez-vous",
     "walkin": "Sans RDV",
     "contact": "Contact",
@@ -40,7 +40,8 @@
     "chronoLead": "La clinique est partenaire de Chronometriq pour les délais sur place. Ce site n’ouvre pas cette file et ne réserve pas de plage.",
     "ramqTitle": "RAMQ",
     "ramqLead": "La page Contact de la clinique dit que tous les services sont couverts par la RAMQ. Nous n’inventons pas de tarifs privés.",
-    "visitTitle": "Venir"
+    "visitTitle": "Venir",
+    "visitNote": "Horaires temporaires, comme sur la barre rouge. La page sans rendez-vous publie aussi 7 h – 19 h tous les jours, y compris les fériés. Appelez pour confirmer."
   },
   "services": {
     "kicker": "dans un même édifice",
@@ -49,8 +50,23 @@
   },
   "clinic": {
     "kicker": "Côte-Vertu",
-    "title": "La clinique",
-    "lead": "Depuis 1998, Le Plein Ciel soigne Saint-Laurent et les alentours. C’est un GMF-R — un groupe de médecine de famille avec accès sans rendez-vous, y compris les fins de semaine et les fériés."
+    "title": "Notre clinique",
+    "lead": "Depuis 1998, Le Plein Ciel soigne Saint-Laurent et les alentours. C’est un GMF-R — des médecins de famille avec d’autres professionnels, dans un même édifice.",
+    "gmfTitle": "Ce qu’est un GMF-R",
+    "gmfBody": "Un groupe de médecine de famille. Meilleur suivi, qualité et accès. Les médecins d’ici collaborent avec les hôpitaux, pharmacies et services sociaux de la région.",
+    "onsiteTitle": "Sur place",
+    "onsite": "Radiologie simple et échographie, prises de sang, et une équipe GMF : infirmières cliniciennes, psychologues, travailleurs sociaux, nutritionnistes, inhalothérapeutes, kinésiologues et pharmaciens cliniciens.",
+    "walkinNote": "Le sans rendez-vous est annoncé toute la semaine, y compris les fins de semaine et les fériés. Voir la barre rouge pour les horaires temporaires actuellement affichés.",
+    "ctaWalkin": "Sans rendez-vous",
+    "ctaContact": "Contact"
+  },
+  "careers": {
+    "kicker": "médecins seulement",
+    "title": "Carrières",
+    "lead": "La clinique dit chercher toujours des médecins et spécialistes. Elle n’accepte que les candidatures de médecins.",
+    "why": "Elle mentionne le soutien administratif, la formation continue, des bureaux pensés pour le travail, et le complément entre médecins de famille, spécialistes et autres professionnels sur place.",
+    "cta": "Envoyez votre CV à la clinique",
+    "note": "Joignez un CV. Ce site ne recueille pas de fichiers."
   },
   "hours": {
     "today": "Horaires temporaires",

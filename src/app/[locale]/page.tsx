@@ -63,16 +63,16 @@ export default async function HomePage({ params }: Props) {
           <Link href="/services" className="bg-[#1f8ad2] px-4 py-8 text-center text-paper hover:bg-[#1878b8]">
             <span className="block text-[0.78rem] tracking-[0.16em] uppercase">{t('tileDepartments')}</span>
           </Link>
-          <Link href="/services" className="bg-[#3aa0e0] px-4 py-8 text-center text-paper hover:bg-[#2b90d0]">
+          <Link href="/clinic" className="bg-[#3aa0e0] px-4 py-8 text-center text-paper hover:bg-[#2b90d0]">
             <span className="block text-[0.78rem] tracking-[0.16em] uppercase">{t('tileClinic')}</span>
           </Link>
-          <a
-            href={`mailto:${house.email}`}
+          <Link
+            href="/careers"
             className="bg-[#5bb0e8] px-4 py-8 text-center text-paper hover:bg-[#4aa4de]"
           >
             <span className="block text-[0.78rem] tracking-[0.16em] uppercase">{t('tileCareers')}</span>
             <span className="mt-1 block text-xs text-paper/80">{t('tileCareersSub')}</span>
-          </a>
+          </Link>
           <Link href="/contact" className="bg-[#7cc2f0] px-4 py-8 text-center text-navy hover:bg-[#6bb6e8]">
             <span className="block text-[0.78rem] tracking-[0.16em] uppercase">{t('tileContact')}</span>
             <span className="mt-1 block text-xs text-navy/70">{t('tileContactSub')}</span>
@@ -125,6 +125,7 @@ export default async function HomePage({ params }: Props) {
             </li>
           ))}
         </ul>
+        <p className="mt-4 text-sm text-muted">{t('visitNote')}</p>
         <a href={house.phoneHref} className="mt-6 inline-block text-ink">
           {house.phone}
         </a>

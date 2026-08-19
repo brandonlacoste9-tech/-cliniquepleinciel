@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { departments } from '@/content/house';
@@ -33,6 +34,11 @@ export default async function ServicesPage({ params }: Props) {
       <div className="mt-14 space-y-14">
         {departments.map((item) => (
           <article key={item.id} className="border-t border-line pt-8">
+            {'image' in item && item.image ? (
+              <div className="relative mb-6 min-h-[12rem] overflow-hidden">
+                <Image src={item.image} alt="" fill className="object-cover" sizes="760px" />
+              </div>
+            ) : null}
             <h2 className="text-3xl font-light text-ink">{item.title[lang]}</h2>
             <p className="mt-4 text-lg leading-relaxed text-ink">{item.body[lang]}</p>
             <p className="mt-3 text-sm text-muted">{item.hours[lang]}</p>

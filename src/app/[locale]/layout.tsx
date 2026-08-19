@@ -7,6 +7,7 @@ import { notFound } from 'next/navigation';
 import { LetsChat } from '@/components/chat/LetsChat';
 import { SiteFooter } from '@/components/layout/SiteFooter';
 import { SiteHeader } from '@/components/layout/SiteHeader';
+import { WalkinBar } from '@/components/layout/WalkinBar';
 import { routing } from '@/i18n/routing';
 
 const heading = Barlow_Condensed({
@@ -65,6 +66,7 @@ export default async function LocaleLayout({ children, params }: Props) {
               {children}
             </main>
             <SiteFooter />
+            <WalkinBar />
             <LetsChat />
           </div>
         </NextIntlClientProvider>

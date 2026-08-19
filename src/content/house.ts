@@ -60,11 +60,15 @@ export function walkinBookUrl(locale: Locale) {
   return house.walkinBook[locale];
 }
 
-/** Walk-in page: 7 days and holidays, 7:00–19:00. */
+/** Temporary hours from the live Icegram banner. Home and the red bar use this. */
 export const hours = [
   {
-    days: { en: 'Monday–Sunday · holidays', fr: 'Lundi au dimanche · jours fériés' },
+    days: { en: 'Monday–Friday', fr: 'Lundi au vendredi' },
     time: { en: '7:00–19:00', fr: '7 h – 19 h' },
+  },
+  {
+    days: { en: 'Saturday–Sunday', fr: 'Samedi et dimanche' },
+    time: { en: '9:00–16:00', fr: '9 h – 16 h' },
   },
 ] as const;
 
@@ -130,6 +134,7 @@ export const departments = [
     phone: house.phone,
     href: house.phoneHref,
     note: { en: 'By appointment, for patients of the clinic', fr: 'Sur rendez-vous, pour les patients de la clinique' },
+    image: '/dept-family.jpg',
   },
   {
     id: 'walkin',
@@ -142,6 +147,7 @@ export const departments = [
     phone: `${house.phone}, option 2`,
     href: house.phoneHref,
     note: { en: 'No family doctor at this clinic required', fr: 'Pas besoin d’un médecin de famille ici' },
+    image: '/dept-walkin.jpg',
   },
   {
     id: 'specialists',
@@ -157,6 +163,7 @@ export const departments = [
       en: 'Appointment and a family-doctor referral required',
       fr: 'Rendez-vous et référence d’un médecin de famille requis',
     },
+    image: '/dept-specialists.jpg',
   },
   {
     id: 'women',
